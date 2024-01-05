@@ -1,13 +1,13 @@
 ## [GitNap](./Home)
 
-+ [About](en-About.md)
++ [About](en-About)
 + [Requirements](en-Requirements)
 + [Architecture](en-Architecture)
 + [Security](en-Security)
 
 ***
 
-+ [Sobre](pt/pt-About)
++ [Sobre](pt-About)
 + [Dependências](pt-Requirements)
 + [Arquitetura](pt-Architecture)
 + [Segurança](pt-Security)
